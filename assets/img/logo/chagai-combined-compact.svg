@@ -1,0 +1,43 @@
+<svg width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="compactGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1f2937;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Compact Security Shield Icon -->
+  <g transform="translate(2, 2)">
+    <!-- Shield Shape -->
+    <path d="M18 3 C11 3, 6 6, 6 11 C6 20, 13 28, 18 30 C23 28, 30 20, 30 11 C30 6, 25 3, 18 3 Z" 
+          fill="url(#compactGradient)" 
+          stroke="#1e3a8a" 
+          stroke-width="1"/>
+    
+    <!-- Lock Body -->
+    <rect x="13" y="15" width="10" height="8" rx="1" ry="1" 
+          fill="#1f2937" 
+          stroke="#1e3a8a" 
+          stroke-width="0.5"/>
+    
+    <!-- Lock Shackle -->
+    <path d="M15.5 15 C15.5 12.5, 16.5 11, 18 11 C19.5 11, 20.5 12.5, 20.5 15" 
+          fill="none" 
+          stroke="#1f2937" 
+          stroke-width="1" 
+          stroke-linecap="round"/>
+    
+    <!-- Lock Keyhole -->
+    <circle cx="18" cy="18" r="1" fill="#3b82f6"/>
+    <rect x="17.5" y="18" width="1" height="2.5" fill="#3b82f6"/>
+  </g>
+  
+  <!-- CHAGAI Text -->
+  <text x="42" y="25" 
+        font-family="Arial, sans-serif" 
+        font-size="16" 
+        font-weight="bold" 
+        fill="#1f2937" 
+        letter-spacing="0.5px">CHAGAI</text>
+</svg>

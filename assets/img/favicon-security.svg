@@ -1,0 +1,44 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Favicon Gradients -->
+    <linearGradient id="faviconShieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="faviconLockGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="16" cy="16" r="15" fill="#ffffff" stroke="#1e3a8a" stroke-width="1"/>
+  
+  <!-- Shield Icon -->
+  <g transform="translate(6, 4)">
+    <!-- Main Shield Shape -->
+    <path d="M10 2 C6 2, 2 4, 2 8 C2 16, 6 22, 10 24 C14 22, 18 16, 18 8 C18 4, 14 2, 10 2 Z" 
+          fill="url(#faviconShieldGradient)" 
+          stroke="#1e3a8a" 
+          stroke-width="0.8"/>
+    
+    <!-- Lock Body -->
+    <rect x="7" y="12" width="6" height="5" rx="1" ry="1" 
+          fill="url(#faviconLockGradient)" 
+          stroke="#1f2937" 
+          stroke-width="0.4"/>
+    
+    <!-- Lock Shackle -->
+    <path d="M8.5 12 C8.5 10, 9.2 8.5, 10 8.5 C10.8 8.5, 11.5 10, 11.5 12" 
+          fill="none" 
+          stroke="url(#faviconLockGradient)" 
+          stroke-width="1" 
+          stroke-linecap="round"/>
+    
+    <!-- Lock Keyhole -->
+    <circle cx="10" cy="14" r="0.8" fill="#ffffff"/>
+    <rect x="9.6" y="14" width="0.8" height="2" fill="#ffffff"/>
+  </g>
+</svg>

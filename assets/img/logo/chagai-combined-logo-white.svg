@@ -1,0 +1,55 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradientWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e5e7eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1d5db;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradientWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3f4f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Security Shield Icon -->
+  <g transform="translate(5, 5)">
+    <!-- Shield Shape -->
+    <path d="M25 5 C15 5, 7.5 10, 7.5 17.5 C7.5 30, 17.5 42.5, 25 45 C32.5 42.5, 42.5 30, 42.5 17.5 C42.5 10, 35 5, 25 5 Z" 
+          fill="url(#logoGradientWhite)" 
+          stroke="#ffffff" 
+          stroke-width="1.5"/>
+    
+    <!-- Lock Body -->
+    <rect x="17.5" y="22.5" width="15" height="12.5" rx="1.5" ry="1.5" 
+          fill="#1f2937" 
+          stroke="#ffffff" 
+          stroke-width="0.5"/>
+    
+    <!-- Lock Shackle -->
+    <path d="M21 22.5 C21 19, 23 16, 25 16 C27 16, 29 19, 29 22.5" 
+          fill="none" 
+          stroke="#1f2937" 
+          stroke-width="1.5" 
+          stroke-linecap="round"/>
+    
+    <!-- Lock Keyhole -->
+    <circle cx="25" cy="27.5" r="1.5" fill="#ffffff"/>
+    <rect x="24.25" y="27.5" width="1.5" height="4" fill="#ffffff"/>
+  </g>
+  
+  <!-- CHAGAI Text -->
+  <text x="65" y="35" 
+        font-family="Arial, sans-serif" 
+        font-size="24" 
+        font-weight="bold" 
+        fill="url(#textGradientWhite)" 
+        letter-spacing="1px">CHAGAI</text>
+  
+  <!-- Subtitle -->
+  <text x="65" y="48" 
+        font-family="Arial, sans-serif" 
+        font-size="10" 
+        font-weight="normal" 
+        fill="#d1d5db" 
+        letter-spacing="0.5px">SECURITY SERVICES</text>
+</svg>

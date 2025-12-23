@@ -1,0 +1,63 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- White Logo Gradients -->
+    <linearGradient id="whiteShieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="whiteLockGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shield Icon -->
+  <g transform="translate(5, 5)">
+    <!-- Main Shield Shape -->
+    <path d="M25 5 C15 5, 5 10, 5 20 C5 35, 15 45, 25 50 C35 45, 45 35, 45 20 C45 10, 35 5, 25 5 Z" 
+          fill="url(#whiteShieldGradient)" 
+          stroke="#ffffff" 
+          stroke-width="1.5"/>
+    
+    <!-- Lock Body -->
+    <rect x="18" y="25" width="14" height="12" rx="2" ry="2" 
+          fill="url(#whiteLockGradient)" 
+          stroke="#1e3a8a" 
+          stroke-width="0.8"/>
+    
+    <!-- Lock Shackle -->
+    <path d="M21 25 C21 21, 23 18, 25 18 C27 18, 29 21, 29 25" 
+          fill="none" 
+          stroke="url(#whiteLockGradient)" 
+          stroke-width="2" 
+          stroke-linecap="round"/>
+    
+    <!-- Lock Keyhole -->
+    <circle cx="25" cy="30" r="1.5" fill="#ffffff"/>
+    <rect x="24.2" y="30" width="1.6" height="4" fill="#ffffff"/>
+  </g>
+  
+  <!-- Company Name -->
+  <text x="60" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">
+    CHAGAI
+  </text>
+  
+  <!-- Tagline -->
+  <text x="60" y="40" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#e2e8f0">
+    SECURITY SERVICES
+  </text>
+  
+  <!-- Decorative Elements -->
+  <line x1="60" y1="45" x2="180" y2="45" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Security Badge Elements -->
+  <circle cx="175" cy="20" r="8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="175" cy="20" r="4" fill="#ffffff" opacity="0.3"/>
+  
+  <!-- Professional Accent -->
+  <rect x="185" y="15" width="2" height="10" fill="#ffffff" opacity="0.8"/>
+  <rect x="188" y="12" width="2" height="16" fill="#ffffff" opacity="0.6"/>
+  <rect x="191" y="18" width="2" height="4" fill="#ffffff" opacity="0.4"/>
+</svg>
